@@ -3,18 +3,18 @@
   "releasedAt": "2026-12-30T00:00:00+08:00",
   "channel": "stable",
   "portable": {
-    "name": "教师工作台-便携版-1.20.0-op.exe",
-    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/%E6%95%99%E5%B8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E4%BE%BF%E6%90%BA%E7%89%88-1.20.0-op.exe",
+    "name": "teacher-workbench-portable-1.20.0-op.exe",
+    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/teacher-workbench-portable-1.20.0-op.exe",
     "sha256": "21056fad70d1984707b7fbee18e1e90e72a91c94c82e41cd4a33b5b456daa9dc"
   },
   "installer": {
-    "name": "教师工作台 Setup 1.20.0-op.exe",
-    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/%E6%95%99%E5%B8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0%20Setup%201.20.0-op.exe",
+    "name": "teacher-workbench-setup-1.20.0-op.exe",
+    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/teacher-workbench-setup-1.20.0-op.exe",
     "sha256": "fff4b1cf77edd5ddf7b4ba5fb94f104fbb0b8dedb64cb81b4d2cd01a29e5ac57"
   },
   "colleagueZip": {
-    "name": "教师工作台-同事版.zip",
-    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/%E6%95%99%E5%B8%88%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E5%90%8C%E4%BA%8B%E7%89%88.zip",
+    "name": "teacher-workbench-colleague-1.20-op.zip",
+    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.0-op/teacher-workbench-colleague-1.20-op.zip",
     "sha256": "4a76cc56ef7bbf1494056c83881af357ed45d0970f940d43ff94f762093f99ca"
   },
   "notes": "1.20-op：个人信息变量化、首次启动引导、动态版本、GitHub Releases 自动更新"
