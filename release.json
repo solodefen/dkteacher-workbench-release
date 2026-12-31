@@ -1,12 +1,12 @@
 {
-  "latest": "1.20.3-op",
-  "version": "1.20.3-op",
-  "releasedAt": "2026-12-30T22:00:00+08:00",
+  "latest": "1.20.4-op",
+  "version": "1.20.4-op",
+  "releasedAt": "2026-12-31T09:18:22+08:00",
   "channel": "stable",
   "colleagueZip": {
-    "name": "teacher-workbench-colleague-1.20.3-op.zip",
-    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.3-op/teacher-workbench-colleague-1.20.3-op.zip",
-    "sha256": "45b77a6569a9205935fe512fd8d7d3b4cf9ac2ac29e06069caee54aa37e620de"
+    "name": "teacher-workbench-colleague-1.20.4-op.zip",
+    "url": "https://github.com/solodefen/dkteacher-workbench-release/releases/download/v1.20.4-op/teacher-workbench-colleague-1.20.4-op.zip",
+    "sha256": "4da2a79fdb66330e5d5f2b9bb19a28ae374e480786e39ab70df4ab149f5a1710"
   },
-  "notes": "1.20.3-op：同事版（解压即用，含便携版 exe 与 tools）；自动更新只拉取同事版 zip"
+  "notes": "1.20.4-op：同事版（解压即用，含便携版 exe 与 tools）；自动更新只拉取同事版 zip；入账占用重试+弹窗、bat 入口定时任务模板"
 }
